@@ -19,6 +19,7 @@ BigQuery is on [StackOverflow](https://stackoverflow.com/questions/tagged/google
 ## Projects/Repos
 
 * [BigQuery Utils](https://github.com/GoogleCloudPlatform/bigquery-utils): This repository provides useful utilities to assist you in migration and usage of BigQuery.
+* [bqlens](https://github.com/Manthan404/bqlens) - Read-only CLI that finds wasted BigQuery spend in one command.
 
 ## Libraries
 
