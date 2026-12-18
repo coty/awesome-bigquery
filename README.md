@@ -17,6 +17,7 @@ BigQuery is on [StackOverflow](https://stackoverflow.com/questions/tagged/google
 * 📙 [Official Documentation](https://cloud.google.com/bigquery/docs/)
 
 ## Projects/Repos
+* [BQLeak](https://bqleak.dkvv.click): Browser-local analyzer for BigQuery INFORMATION_SCHEMA.JOBS_BY_PROJECT and TABLE_STORAGE CSV exports that flags high-scan queries, compares logical vs. physical storage billing, and generates reviewable DDL.
 
 * [BigQuery Utils](https://github.com/GoogleCloudPlatform/bigquery-utils): This repository provides useful utilities to assist you in migration and usage of BigQuery.
 
